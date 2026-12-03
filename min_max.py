@@ -3,7 +3,7 @@
 import math
 import os
 import random
-import res
+import re
 import sys
 
 #
